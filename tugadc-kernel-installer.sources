@@ -1,0 +1,7 @@
+# Atualizacoes do TUGADC Kernel Installer, pelo APT e pela loja Discover
+Types: deb
+URIs: https://tugatechlabdc.github.io/tugadc-kernel-installer
+Suites: stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/tugadc-kernel-installer.gpg

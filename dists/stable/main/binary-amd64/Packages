@@ -1,0 +1,26 @@
+Package: tugadc-kernel-installer
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: admin
+Maintainer: David Caixinha <tugatechlabDC@users.noreply.github.com>
+Installed-Size: 788
+Depends: python3 (>= 3.11), python3-pyqt6 (>= 6.5), python3-pyqt6.qtsvg, pkexec, apt, ca-certificates, curl, kmod, patch, hicolor-icon-theme
+Recommends: pciutils, mokutil, openssl, sbsigntool, polkit-kde-agent-1 | polkit-1-auth-agent, qt6-wayland, qt6-svg-plugins, qt6-translations-l10n, libnotify-bin
+Suggests: dkms
+Filename: pool/main/tugadc-kernel-installer_1.1.0_all.deb
+Size: 195724
+MD5sum: 1e2518fc2a1583295c5314f9bc7642f3
+SHA1: 30d8d18b353797ddce1414365abeb39213cefb83
+SHA256: 93e16ed5d4a3e21cce4c1e39301d4648589973afa59a1d4c12be88ff7b24aaf6
+SHA512: 31a8458f763ebc63bde9ab255974be67fab6790c98d68d57f4fd72b762c01f1ad1e8af26d33a6965088c17988cdd795114ada05747ee666a53295a6a29dbee1b
+Homepage: https://github.com/tugatechlabDC/tugadc-kernel-installer
+Description: instala, compila e gere kernels Linux em Debian com KDE Plasma
+ Instala os kernels oficiais do Debian (padrao e tempo real) e os kernels
+ Liquorix e XanMod, juntando os repositorios oficiais quando sao precisos.
+ Compila um kernel a medida a partir do kernel.org, com BORE e NTSYNC, e
+ escolhe o kernel que arranca por predefinicao.
+ .
+ Confirma que os drivers DKMS, como o da NVIDIA, ficaram prontos para cada
+ kernel e assina os kernels para usar com o Secure Boot.
+

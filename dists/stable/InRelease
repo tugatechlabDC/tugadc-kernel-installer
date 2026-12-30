@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 all
+Codename: stable
+Components: main
+Date: Wed, 30 Dec 2026 17:57:46 +0000
+Label: TUGADC
+Origin: TUGADC
+Suite: stable
+MD5Sum:
+ 674e958d15f7fb02ca9952eb9665b1b5             1423 main/binary-all/Packages
+ 0cc62c4173375e03b7a79da2b91726d1              906 main/binary-all/Packages.gz
+ 674e958d15f7fb02ca9952eb9665b1b5             1423 main/binary-amd64/Packages
+ 0cc62c4173375e03b7a79da2b91726d1              906 main/binary-amd64/Packages.gz
+SHA1:
+ 2092dad8559e5b462b10192851d1c1c2a428fdaa             1423 main/binary-all/Packages
+ 55fa5679dbd262a992a4949f3a954c8d7d19425c              906 main/binary-all/Packages.gz
+ 2092dad8559e5b462b10192851d1c1c2a428fdaa             1423 main/binary-amd64/Packages
+ 55fa5679dbd262a992a4949f3a954c8d7d19425c              906 main/binary-amd64/Packages.gz
+SHA256:
+ f0944f65fbec00bee286dd355d3e37298367ee665c4586eca8ca7181370b2c5e             1423 main/binary-all/Packages
+ 76357907c4436e215afa400d17be4d8895ee5fd8f6867b8cfd025154fe4c1046              906 main/binary-all/Packages.gz
+ f0944f65fbec00bee286dd355d3e37298367ee665c4586eca8ca7181370b2c5e             1423 main/binary-amd64/Packages
+ 76357907c4436e215afa400d17be4d8895ee5fd8f6867b8cfd025154fe4c1046              906 main/binary-amd64/Packages.gz
+SHA512:
+ 697ae29d25ecd70f4b97071d4c9ec1ab3cfe37f760e2185b1e92986840f961f8b1966e7b7d09388b6f6d1ea26f286572137aa5ac3d932127c35b6696dacff01c             1423 main/binary-all/Packages
+ 1fd663caf62e79f4f38d909109c51ec6e9ab8211438306f8319bee9fa50745b58081d384b347dd23d00eb7a4eb07f1beecd710d3c0f7735174572deed673394a              906 main/binary-all/Packages.gz
+ 697ae29d25ecd70f4b97071d4c9ec1ab3cfe37f760e2185b1e92986840f961f8b1966e7b7d09388b6f6d1ea26f286572137aa5ac3d932127c35b6696dacff01c             1423 main/binary-amd64/Packages
+ 1fd663caf62e79f4f38d909109c51ec6e9ab8211438306f8319bee9fa50745b58081d384b347dd23d00eb7a4eb07f1beecd710d3c0f7735174572deed673394a              906 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEE9Uu83t8vdgEoLANu4IyiwhbJYuEFAms1RhoACgkQ4IyiwhbJ
+YuF3lg//cG+S2rEroW8wQFcbA+4GWspD3DilfegKCMcNe2pS7DenYZzBVszXeRg+
+JkX4MuvU+AlT94APURV1Xww4707Z656TSgsILXkuV6MlWeBcemEDUvhC6qoBTEND
+jipI8Ut5WvJ1lgzGPiLO+bMyePNOTCy7aK5wDwu3tBCf9P91l2IQgz4jRXHLi1s7
+j2Lwkc3GhANDv4QvotaT358vSDYk+ZrApklX9dq9MHg5Nxk3u2/nPEEUSLrYLbvR
+VqAsdrqBghDTyGlNV2fhzwNTGtl21oTYqKkqXyI2vzY1NY1YCYxna7Gmg3PXF6qx
+2v9oUyMm3i/S8dKlGWLTpHapvJNIqRNDuBXXBXJe0kLgC3MO2RxF9eG6otZJ8OhZ
+Z4ZcFFefVzFv+ZKZnH9GFEvMR4ycsWG0evkflgntgebjUCWRhGWtrA73WjWJ0OeE
+ICk2iB9v8T1TbxeZ7W+U8mSVp0F7pj82Eb+/qX8sG+NgWlse9PdRn64CACGoUdRg
+VpcrXYOJj+uMcAJge8ErISHcAhsdOPyG4TVP3H+IUbhTenxXbvpMogjSqtAIBru0
+wTcDQf4bBNuZv7KyhFHX5cyZc9IU39ojMy2aEyVHxJYhzMrmowNVDzlnKez5tw7m
+c2TWNoJqabJWOuTSVF0uxuBB5edQ+nBbuvlbq75uZjdbZNyzdXA=
+=loQr
+-----END PGP SIGNATURE-----
