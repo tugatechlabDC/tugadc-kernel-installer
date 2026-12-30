@@ -1,0 +1,6 @@
+#!/bin/sh
+# TUGADC Kernel Installer: corrige o codigo do driver NVIDIA antes de o DKMS o compilar.
+# O nome comeca por 00 para correr antes do "dkms". Nunca faz falhar a instalacao de um kernel.
+H=/usr/lib/tugadc-kernel-installer/helper
+[ -x "$H" ] && ls -d /usr/src/nvidia-* >/dev/null 2>&1 && "$H" nvidia-patch || true
+exit 0

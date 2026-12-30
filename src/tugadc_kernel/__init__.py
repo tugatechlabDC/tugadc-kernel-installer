@@ -1,0 +1,6 @@
+"""TUGADC Kernel Installer: instala, compila e gere kernels Linux em Debian com KDE Plasma."""
+__version__ = "1.1.0"
+APP_NAME = "TUGADC Kernel Installer"
+APP_ID = "org.tugadc.KernelInstaller"
+PKG = "tugadc-kernel-installer"
+AUTHOR = "David Caixinha"

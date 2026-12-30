@@ -1,0 +1,5 @@
+#!/usr/bin/python3 -I
+import sys
+sys.path.insert(0, "/usr/share/tugadc-kernel-installer")
+from tugadc_kernel.app import main  # noqa: E402
+sys.exit(main())

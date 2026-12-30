@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=TUGADC Kernel Installer
+GenericName=Kernel Manager
+GenericName[pt]=Gestor de kernels
+GenericName[pt_BR]=Gerenciador de kernels
+GenericName[es]=Gestor de kernels
+GenericName[fr]=Gestionnaire de noyaux
+GenericName[it]=Gestore di kernel
+GenericName[de]=Kernelverwaltung
+Comment=Install, build and manage Linux kernels on Debian
+Comment[pt]=Instala, compila e gere kernels Linux em Debian
+Comment[pt_BR]=Instala, compila e gerencia kernels Linux no Debian
+Comment[es]=Instala, compila y gestiona kernels Linux en Debian
+Comment[fr]=Installe, compile et gère les noyaux Linux sur Debian
+Comment[it]=Installa, compila e gestisce kernel Linux su Debian
+Comment[de]=Linux-Kernel unter Debian installieren, kompilieren und verwalten
+Exec=tugadc-kernel-installer
+Icon=tugadc-kernel-installer
+Categories=System;Qt;KDE;
+Keywords=kernel;linux;xanmod;liquorix;bore;nvidia;dkms;secure boot;
+StartupNotify=true
+SingleMainWindow=true

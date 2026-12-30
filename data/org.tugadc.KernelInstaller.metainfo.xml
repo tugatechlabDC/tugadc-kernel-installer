@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.tugadc.KernelInstaller</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>TUGADC Kernel Installer</name>
+  <summary>Install, build and manage Linux kernels on Debian</summary>
+  <summary xml:lang="pt">Instala, compila e gere kernels Linux em Debian</summary>
+  <description>
+    <p>Installs the official Debian kernels (standard and real-time), Liquorix and XanMod, builds your own kernel from kernel.org and checks that the NVIDIA and other DKMS drivers are ready.</p>
+    <p xml:lang="pt">Instala os kernels oficiais do Debian (padrão e tempo real), o Liquorix e o XanMod, compila o seu próprio kernel a partir do kernel.org e confirma que o driver NVIDIA e os outros drivers DKMS estão prontos.</p>
+  </description>
+  <categories><category>System</category></categories>
+  <launchable type="desktop-id">org.tugadc.KernelInstaller.desktop</launchable>
+  <icon type="stock">tugadc-kernel-installer</icon>
+  <developer id="org.tugadc"><name>David Caixinha</name></developer>
+  <url type="homepage">https://github.com/tugatechlabDC/tugadc-kernel-installer</url>
+  <url type="bugtracker">https://github.com/tugatechlabDC/tugadc-kernel-installer/issues</url>
+  <screenshots>
+    <screenshot type="default"><image>https://raw.githubusercontent.com/tugatechlabDC/tugadc-kernel-installer/main/docs/kernels-escuro.png</image></screenshot>
+    <screenshot><image>https://raw.githubusercontent.com/tugatechlabDC/tugadc-kernel-installer/main/docs/compilar-claro.png</image></screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases><release version="1.1.0" date="2026-12-30"/><release version="1.0.0" date="2026-12-30"/></releases>
+</component>

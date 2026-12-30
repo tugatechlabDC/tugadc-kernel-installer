@@ -1,0 +1,14 @@
+tugadc-kernel-installer (1.1.0) stable; urgency=medium
+
+  * Novas linguas: italiano e alemao.
+  * NVIDIA: o codigo do driver e corrigido para os kernels 7.x antes de cada compilacao.
+  * AMD Ryzen X3D: escolha dos nucleos preferidos (mais cache ou mais velocidade).
+  * Repositorio APT proprio: atualizacoes pelo apt e pela loja Discover.
+
+ -- David Caixinha <tugatechlabDC@users.noreply.github.com>  Wed, 30 Dec 2026 17:30:00 +0000
+
+tugadc-kernel-installer (1.0.0) stable; urgency=medium
+
+  * Primeira versao.
+
+ -- David Caixinha <tugatechlabDC@users.noreply.github.com>  Wed, 30 Dec 2026 17:00:00 +0000

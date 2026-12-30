@@ -1,0 +1,14 @@
+#!/bin/sh
+set -e
+case "$1" in
+    remove|purge)
+        # Sem a aplicacao, o assinador automatico deixa de existir
+        rm -f /etc/kernel/postinst.d/zy-tugadc-sign
+        ;;
+esac
+if [ "$1" = "purge" ]; then
+    # A chave do Secure Boot (/var/lib/tugadc-kernel-installer/mok) fica guardada:
+    # apaga-la impedia de voltar a assinar com a chave que o firmware ja conhece.
+    rm -f /etc/default/grub.d/90-tugadc-kernel.cfg /etc/modprobe.d/tugadc-x3d.conf
+fi
+exit 0

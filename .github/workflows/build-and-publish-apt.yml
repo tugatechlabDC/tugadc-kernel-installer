@@ -1,0 +1,36 @@
+name: Criar o DEB e publicar no repositório APT
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+permissions:
+  contents: write
+concurrency: apt-repo
+jobs:
+  deb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./packaging/build-deb.sh
+      - uses: actions/upload-artifact@v4
+        with: { name: deb, path: dist/*.deb }
+      - name: Juntar o DEB à release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "TUGADC Kernel Installer ${GITHUB_REF_NAME#v}" --notes-file RELEASE_NOTES.md
+          gh release upload "$GITHUB_REF_NAME" dist/*.deb --clobber
+      - name: Publicar no repositório APT (GitHub Pages)
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GPG_PRIVATE_KEY: ${{ secrets.GPG_PRIVATE_KEY }}
+          GPG_PASSPHRASE: ${{ secrets.GPG_PASSPHRASE }}
+        run: |
+          if [ -z "$GPG_PRIVATE_KEY" ]; then echo "::warning::Sem GPG_PRIVATE_KEY: o repositório APT não foi publicado"; exit 0; fi
+          sudo apt-get update -q && sudo apt-get install -yq apt-utils
+          gpg --batch --import <<< "$GPG_PRIVATE_KEY"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin gh-pages && git worktree add public gh-pages || git worktree add --orphan -b gh-pages public
+          ./packaging/build-apt-repo.sh
+          cd public && git add -A && git commit -m "Repositório APT: $GITHUB_REF_NAME" && git push origin gh-pages

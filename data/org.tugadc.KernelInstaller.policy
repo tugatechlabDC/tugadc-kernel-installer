@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>TUGADC</vendor>
+  <action id="org.tugadc.KernelInstaller.manage">
+    <description>Install, remove and configure Linux kernels</description>
+    <description xml:lang="pt">Instalar, remover e configurar kernels Linux</description>
+    <message>Authentication is required to change the kernels of this computer</message>
+    <message xml:lang="pt">É preciso autenticar-se para alterar os kernels deste computador</message>
+    <message xml:lang="pt_BR">É preciso se autenticar para alterar os kernels deste computador</message>
+    <message xml:lang="es">Es necesario autenticarse para cambiar los kernels de este ordenador</message>
+    <message xml:lang="fr">Une authentification est nécessaire pour modifier les noyaux de cet ordinateur</message>
+    <message xml:lang="it">È necessario autenticarsi per modificare i kernel di questo computer</message>
+    <message xml:lang="de">Zum Ändern der Kernel dieses Computers ist eine Anmeldung nötig</message>
+    <icon_name>tugadc-kernel-installer</icon_name>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/tugadc-kernel-installer/helper</annotate>
+  </action>
+</policyconfig>
