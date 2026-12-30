@@ -123,7 +123,7 @@ A janela nunca corre como root. O que precisa de administrador passa por um prog
 
 ### Publicar uma versão nova
 
-A cada etiqueta `v*`, o GitHub Actions cria o DEB, junta-o à release e publica-o no repositório APT (ramo `gh-pages`). Para o repositório APT é preciso criar uma vez, em *Settings → Secrets and variables → Actions*, o segredo `GPG_PRIVATE_KEY` com a chave privada do repositório. O `GPG_PASSPHRASE` só é preciso se a chave tiver palavra-passe.
+A cada release (etiqueta `1.1.0` ou `v1.1.0`), o GitHub Actions cria o DEB, junta-o à release e publica-o no repositório APT (ramo `gh-pages`). Para o repositório APT é preciso criar uma vez, em *Settings → Secrets and variables → Actions*, o segredo `GPG_PRIVATE_KEY` com a chave privada do repositório. O `GPG_PASSPHRASE` só é preciso se a chave tiver palavra-passe.
 
 ## Licença
 
